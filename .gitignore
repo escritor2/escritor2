@@ -1,0 +1,13 @@
+# Sistema e editores
+.DS_Store
+.vscode/
+.idea/
+
+# Dependências e logs locais dos scripts
+node_modules/
+*.log
+
+# Ambiente local
+.env
+.env.*
+!.env.example
